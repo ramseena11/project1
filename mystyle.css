@@ -1,0 +1,84 @@
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+.section1 {
+    background-color:rgb(183, 214, 252);
+
+}
+.inbox{
+    color: rgba(183, 214, 252);
+}
+.madels3{
+    text-align: right;
+}
+.inbox2{
+    margin: 60px;
+
+}
+.inner-line{
+    background-color: black;
+    width: 5px;
+}
+.inbox3{
+    background-color: white;
+    text-align: center;
+}
+.inbox4{
+    margin-top: 30px;
+    height: 350;
+}
+.line{
+    width: 200px;
+    height: 2px;
+    background-color: black;
+    margin: auto;
+
+}
+.inbox5{
+    margin-top: 20px;
+
+}
+.section6{
+    margin-top: 20px;
+}
+.inbox6{
+     margin: 10px;
+ 
+    
+}
+.inbox9{
+    text-align: center;
+    word-spacing: 50px;
+    margin-top: 100px;
+}
+
+.inbox10{
+    word-spacing: normal;
+    
+}
+.section4{
+    
+    background-color:rgb(183, 214, 252) ;
+  
+}
+.section8{
+    background-color: rgba(0, 0, 0, 0.344);
+
+}
+.section3{
+    margin-top: 20px;
+    
+}
+.section5{
+    background-color:rgba(0, 0, 0, 0.344) ;
+}
+@media(max-width:768px){
+    .inbox3{
+        text-align: center;
+    }
+}
+
